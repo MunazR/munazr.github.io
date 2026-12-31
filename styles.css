@@ -3,7 +3,7 @@
   --ink: #141414;
   --muted: #5d5a54;
   --rule: #d6d1c4;
-  --line: #e8421c;
+  --line: #ff6319;
   --sign: #111111;
   --sign-ink: #ffffff;
   --track: 12px;
@@ -102,7 +102,7 @@ ul, ol { list-style: none; }
   color: #fff;
 }
 
-.bullet-m { background: var(--line); }
+.bullet-f { background: var(--line); }
 .bullet-e { background: #0039a6; }
 .bullet-g { background: #6cbe45; color: #111; }
 .bullet-l { background: #a7a9ac; color: #111; }
