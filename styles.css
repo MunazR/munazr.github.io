@@ -102,7 +102,7 @@ ul, ol { list-style: none; }
   color: #fff;
 }
 
-.bullet-f { background: var(--line); }
+.bullet-m { background: var(--line); }
 .bullet-e { background: #0039a6; }
 .bullet-g { background: #6cbe45; color: #111; }
 .bullet-l { background: #a7a9ac; color: #111; }
