@@ -1,67 +1,119 @@
 <!DOCTYPE html>
-<!-- saved from url=(0051)https://getbootstrap.com/examples/starter-template/ -->
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-    <meta name="description" content="Software Engineer">
-    <meta name="author" content="Munaz Rahman">
-    <link rel="icon" href="./favicon.ico">
-
-    <title>Munaz Rahman | Software Engineer</title>
-
-    <!-- Bootstrap core CSS -->
-    <link href="./index_files/bootstrap.min.css" rel="stylesheet">
-
-    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
-    <link href="./index_files/ie10-viewport-bug-workaround.css" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
-
-    <!-- Roboto Font -->
-    <link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
-
-    <!-- Custom styles -->
-    <link href="./index_files/main.css" rel="stylesheet">
-  </head>
-
-  <body>
-
-    <div class="container">
-      <h1 class="heading">Munaz Rahman</h1>
-      <h3 class="heading">Software Engineer</h3>
-      <img class="profile-image" src="./images/munaz_bw.jpg" />
-      <div>
-        <a class="link" href="mailto:munaz.rahman@uwaterloo.ca">
-          <i class="fa fa-envelope" aria-hidden="true"></i>
-          <span>Email</span>
-        </a>
-        <a class="link" href="https://github.com/MunazR">
-          <i class="fa fa-github" aria-hidden="true"></i>
-          <span>GitHub</span>
-        </a>
-        <a class="link" href="https://linkedin.com/in/munaz">
-          <i class="fa fa-linkedin-square" aria-hidden="true"></i>
-          <span>LinkedIn</span>
-        </a>
-        <a class="link" href="./files/resume.pdf">
-          <i class="fa fa-file-text" aria-hidden="true"></i>
-          <span>Résumé</span>
-        </a>
-      </div>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Munaz Rahman is a software engineer in New York.">
+  <meta name="author" content="Munaz Rahman">
+  <meta name="theme-color" content="#111111">
+  <title>Munaz Rahman | Software Engineer</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="./styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="sign">
+    <div class="wrap">
+      <p class="sign-kicker"><span class="bullet bullet-m" aria-hidden="true">M</span> Software Engineer</p>
+      <h1>Munaz Rahman</h1>
+      <p class="sign-dest"><span class="arrow" aria-hidden="true">&rarr;</span> New York, NY</p>
     </div>
+  </header>
 
+  <main class="wrap">
+    <nav class="transfers" aria-label="Contact and links">
+      <h2 class="label">Transfer here for</h2>
+      <ul>
+        <li><a href="mailto:munaz@munaz.dev"><span class="bullet bullet-e" aria-hidden="true">E</span>Email</a></li>
+        <li><a href="https://github.com/MunazR"><span class="bullet bullet-g" aria-hidden="true">G</span>GitHub</a></li>
+        <li><a href="https://linkedin.com/in/munaz"><span class="bullet bullet-l" aria-hidden="true">L</span>LinkedIn</a></li>
+        <li><a href="./files/resume.pdf"><span class="bullet bullet-r" aria-hidden="true">R</span>Résumé</a></li>
+      </ul>
+    </nav>
 
-    <!-- Bootstrap core JavaScript
-    ================================================== -->
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="./index_files/jquery.min.js"></script>
-    <script>window.jQuery || document.write('<script src="../../assets/js/vendor/jquery.min.js"><\/script>')</script>
-    <script src="./index_files/bootstrap.min.js"></script>
-    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
-    <script src="./index_files/ie10-viewport-bug-workaround.js"></script>
-  
-  </body>
+    <section class="route" aria-labelledby="route-title">
+      <h2 class="label" id="route-title">Stops so far</h2>
+      <ol class="line">
+        <li class="stop is-major is-current">
+          <p class="when">2022 &ndash; now</p>
+          <div class="what">
+            <h3>New York, NY <span class="here">You are here</span></h3>
+            <p class="who">Stripe &middot; Software Engineer</p>
+            <p class="note">Designing, building and maintaining APIs, services and systems across Stripe&rsquo;s engineering teams.</p>
+          </div>
+        </li>
+        <li class="stop is-major">
+          <p class="when">2019 &ndash; 2021</p>
+          <div class="what">
+            <h3>San Francisco, CA</h3>
+            <p class="who">Stripe &middot; Software Engineer</p>
+            <p class="note">Took large projects from scoping to release, and fixed production issues across the stack as an on-call engineer.</p>
+          </div>
+        </li>
+        <li class="stop">
+          <p class="when">Fall 2018</p>
+          <div class="what">
+            <h3>San Francisco, CA</h3>
+            <p class="who">Stripe &middot; Intern</p>
+            <p class="note">Paper check deposits in the Dashboard, and a customer balance system with transaction logs and multi-currency support.</p>
+          </div>
+        </li>
+        <li class="stop">
+          <p class="when">Winter 2018</p>
+          <div class="what">
+            <h3>Mountain View, CA</h3>
+            <p class="who">Google &middot; Intern</p>
+            <p class="note">Visualizing and auto-triaging Android bug reports, plus WiFi calling work in Carrier Services.</p>
+          </div>
+        </li>
+        <li class="stop">
+          <p class="when">May &ndash; Dec 2017</p>
+          <div class="what">
+            <h3>Redwood City, CA</h3>
+            <p class="who">Zazzle &middot; Intern</p>
+            <p class="note">Rebuilt the mobile product page and design tool in React Native.</p>
+          </div>
+        </li>
+        <li class="stop">
+          <p class="when">Fall 2016</p>
+          <div class="what">
+            <h3>Montr&eacute;al, QC</h3>
+            <p class="who">SAP &middot; Intern</p>
+            <p class="note">End-to-end features for the Hybris e-commerce platform.</p>
+          </div>
+        </li>
+        <li class="stop">
+          <p class="when">Winter 2016</p>
+          <div class="what">
+            <h3>Waterloo, ON</h3>
+            <p class="who">BlackBerry &middot; Intern</p>
+            <p class="note">An automated Android test suite and ongoing architecture work.</p>
+          </div>
+        </li>
+        <li class="stop">
+          <p class="when">Summer 2015</p>
+          <div class="what">
+            <h3>Toronto, ON</h3>
+            <p class="who">360insights &middot; Intern</p>
+            <p class="note">REST APIs, responsive web apps and a service syncing SQL with MongoDB.</p>
+          </div>
+        </li>
+        <li class="stop is-major is-origin">
+          <p class="when">2014 &ndash; 2019</p>
+          <div class="what">
+            <h3>Waterloo, ON</h3>
+            <p class="who">University of Waterloo &middot; BASc, Honours Computer Engineering</p>
+            <p class="note">Where the line starts. Every intern stop above was a co-op term.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>This is the last stop.</p>
+  </footer>
+</body>
 </html>
