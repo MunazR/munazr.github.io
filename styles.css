@@ -104,7 +104,7 @@ ul, ol { list-style: none; }
 
 .bullet-m { background: var(--line); }
 .bullet-e { background: #0039a6; }
-.bullet-g { background: #6cbe45; }
+.bullet-g { background: #6cbe45; color: #111; }
 .bullet-l { background: #a7a9ac; color: #111; }
 .bullet-r { background: #fccc0a; color: #111; }
 
@@ -232,8 +232,8 @@ a:focus-visible {
   margin-left: 0.5rem;
   padding: 0.2rem 0.5rem;
   border-radius: 3px;
-  background: var(--line);
-  color: #fff;
+  background: var(--ink);
+  color: var(--paper);
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.1em;
